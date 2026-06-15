@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Quota | Privacy Policy</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --fq-navy: #060F25;
+            --fq-dark-navy: #020716;
+            --fq-cyan: #40D3EF;
+            --fq-gold: #F7BA20;
+            --fq-green: #378229;
+            --fq-text: #333;
+            --fq-bg: #F8F9FA;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--fq-text);
+            background: var(--fq-bg);
+            line-height: 1.7;
+            padding-bottom: 70px;
+        }
+
+        /* --- Header (Homepage Replica) --- */
+        .site-header {
+            background-color: var(--fq-navy);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Logo Styling */
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-fq-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 48px;
+            letter-spacing: -4px;
+            line-height: 1;
+        }
+
+        .logo-fq-circle .f-blue {
+            color: #00AEEF;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo-fq-circle .q-green {
+            color: #8DC63F;
+            margin-left: -5px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-text-wrapper {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 15px;
+        }
+
+        .logo-main-text {
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            letter-spacing: 0.5px;
+            line-height: 1;
+            text-transform: uppercase;
+        }
+
+        .logo-main-text span {
+            color: #8DC63F;
+        }
+
+        .logo-sub-text {
+            color: #bbb;
+            font-size: 13px;
+            font-weight: 500;
+            margin-top: 5px;
+            letter-spacing: 0.2px;
+        }
+
+        /* Nav Links */
+        .main-nav {
+            display: flex;
+            gap: 85px;
+            transform: translateY(-5px);
+        }
+
+        .main-nav a {
+            color: white;
+            text-decoration: none;
+            font-family: var(--font-heading);
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+        }
+
+        .main-nav a:hover {
+            color: var(--fq-cyan);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: white;
+            font-size: 20px;
+            transform: translateY(-5px);
+        }
+
+        .header-chat,
+        .header-user {
+            cursor: pointer;
+            position: relative;
+        }
+
+        .chat-dot {
+            position: absolute;
+            top: -2px;
+            right: -4px;
+            width: 8px;
+            height: 8px;
+            background-color: var(--fq-gold);
+            border-radius: 50%;
+        }
+
+                /* Global Header Fixes */
+        .nav-toggle { display: none !important; }
+        .hamburger { display: none; }
+
+        /* Mobile Adjustments */
+        @media (max-width: 992px) {
+            .header-container { padding: 10px 15px; }
+            .logo-area { scale: 0.7; }
+            .main-nav { display: none; } /* Handle mobile dropdown logic separately if needed */
+            .hamburger { display: flex; }
+            .logo-text-wrapper { display: none; } /* Simplify on mobile header */
+        }
+
+        /* Content Styling */
+        .policy-container {
+            max-width: 900px;
+            margin: 60px auto;
+            background: white;
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--fq-navy);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .toc {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            background: #f1f5f9;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 50px;
+            list-style: none;
+        }
+
+        .toc li a {
+            text-decoration: none;
+            color: var(--fq-navy);
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .toc li a:hover {
+            color: var(--fq-cyan);
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--fq-navy);
+            margin: 45px 0 20px;
+            border-left: 5px solid var(--fq-navy);
+            padding-left: 20px;
+        }
+
+        p {
+            margin-bottom: 25px;
+            color: #555;
+            font-size: 17px;
+        }
+
+        .policy-container ul {
+            margin-bottom: 25px;
+            padding-left: 20px;
+        }
+
+        .policy-container li {
+            color: #555;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        
+        .policy-container h3 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--fq-navy);
+            margin: 30px 0 15px;
+        }
+
+        .policy-container hr {
+            border: 0;
+            border-top: 1px solid #E2E8F0;
+            margin: 40px 0;
+        }
+
+
+        .security-row {
+            margin: 60px 0;
+            padding: 30px 0;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+        }
+
+        .security-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .security-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .security-icon {
+            flex: 0 0 65px;
+        }
+
+        .security-icon img {
+            width: 100%;
+            height: auto;
+        }
+
+        .security-text {
+            flex: 1;
+        }
+
+        .security-title {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 18px;
+            color: var(--fq-navy);
+            text-transform: uppercase;
+            margin-bottom: 2px;
+            line-height: 1.1;
+        }
+
+        .security-desc {
+            color: #777;
+            font-size: 15px;
+        }
+
+        .security-check {
+            width: 24px;
+            height: 24px;
+            background-color: var(--fq-green);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            margin-left: auto;
+        }
+
+        @media (max-width: 768px) {
+            .security-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #000000;
+            font-size: 14px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--fq-navy);
+        }
+
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: var(--fq-green);
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-weight: 700;
+            font-size: 17px;
+            z-index: 1000;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo-area">
+                <div class="logo-fq-circle">
+                    <span class="f-blue">F</span><span class="q-green">Q</span>
+                </div>
+                <div class="logo-text-wrapper">
+                    <div class="logo-main-text">FOCUS <span>QUOTA</span></div>
+                    <div class="logo-sub-text">Connecting the Nation to Research</div>
+                </div>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+            <nav class="main-nav">
+                                <a href="#">HOME</a>
+                <a href="#">SERVICES</a>
+                <a href="#">RESOURCES</a>
+                <a href="#">EARN</a>
+                <a href="#">CONTACT</a>
+            </nav>
+
+                        <div class="header-actions">
+                <div class="header-icons">
+                    <div class="header-chat">
+                        <i class="fa-regular fa-comment-dots"></i>
+                        <span class="chat-dot"></span>
+                    </div>
+                    <div class="header-user">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="policy-container">
+        <h1>Focus Quota | Privacy Policy <span
+                style="display: block; font-size: 22px; font-weight: 600; opacity: 0.7; margin-top: 10px;">Privacy,
+                Security & Compliance</span></h1>
+        
+        <p style="text-align: center; color: #666; font-size: 15px; margin-top: -10px; margin-bottom: 40px; font-weight: 500;">Updated Effective Date: 4/8/2026</p>
+
+        <div id="overview">
+            <h2>1. Overview</h2>
+            <p>Focus Quota (“we,” “our,” or “us”) provides qualitative research recruitment services connecting participants with research studies conducted by clients (research buyers, agencies, and organizations).</p>
+            <p>This Privacy Policy explains how we collect, use, disclose, and protect your information when you visit FocusQuota.com or participate in research activities.</p>
+        </div>
+
+        <div id="info-collect">
+            <h2>2. Information We Collect</h2>
+            <h3>Personal Information</h3>
+            <ul>
+                <li>Name, email address, phone number</li>
+                <li>Location and demographic information</li>
+            </ul>
+            
+            <h3>Research & Screening Data</h3>
+            <ul>
+                <li>Survey responses</li>
+                <li>Professional and lifestyle information</li>
+                <li>Opinions and behaviors relevant to studies</li>
+            </ul>
+            
+            <h3>Health Information</h3>
+            <p>We may collect health-related information for research purposes. This is treated as sensitive data and handled with enhanced protections.</p>
+            
+            <h3>Technical & Tracking Data</h3>
+            <ul>
+                <li>IP address</li>
+                <li>Device type</li>
+                <li>Browser data</li>
+                <li>Cookies and tracking technologies</li>
+            </ul>
+        </div>
+
+        <div id="how-we-use">
+            <h2>3. How We Use Information</h2>
+            <p>We use your data to:</p>
+            <ul>
+                <li>Match you with research studies</li>
+                <li>Facilitate participation in interviews, surveys, or focus groups</li>
+                <li>Process incentives/payments</li>
+                <li>Communicate study opportunities</li>
+                <li>Improve our services</li>
+                <li>Track affiliate activity and performance</li>
+            </ul>
+        </div>
+
+        <div id="legal-basis">
+            <h2>4. Legal Basis (UK/EU Users)</h2>
+            <p>Under GDPR and UK GDPR, we rely on:</p>
+            <ul>
+                <li>Consent</li>
+                <li>Legitimate interests</li>
+                <li>Legal obligations</li>
+            </ul>
+        </div>
+
+        <div id="affiliate">
+            <h2>5. Affiliate Disclosure</h2>
+            <p>In accordance with FTC Endorsement Guidelines, we may earn commissions from affiliate links. These do not impact participant eligibility or compensation.</p>
+        </div>
+
+        <hr>
+
+        <div id="cookies">
+            <h2>6. Cookies & Tracking</h2>
+            <p>We use cookies and similar technologies for:</p>
+            <ul>
+                <li>Site functionality</li>
+                <li>Analytics</li>
+                <li>Affiliate tracking</li>
+            </ul>
+            <p>Users in the UK/EU will be asked for consent in compliance with cookie laws (e.g., PECR/ePrivacy).</p>
+        </div>
+
+        <hr>
+
+        <div id="share-data">
+            <h2>7. How We Share Data</h2>
+            <p>We may share information with:</p>
+            <ul>
+                <li>Research clients conducting studies</li>
+                <li>Service providers (hosting, payment, tools)</li>
+                <li>Affiliate partners (tracking only)</li>
+            </ul>
+            <p>We do not sell personal data.</p>
+        </div>
+
+        <div id="international">
+            <h2>8. International Data Transfers</h2>
+            <p>Data may be transferred from the UK/EU to the United States. We implement safeguards such as Standard Contractual Clauses (SCCs).</p>
+        </div>
+
+        <hr>
+
+        <div id="retention">
+            <h2>9. Data Retention</h2>
+            <p>We retain data only as long as necessary for:</p>
+            <ul>
+                <li>Research participation</li>
+                <li>Legal obligations</li>
+                <li>Business operations</li>
+            </ul>
+        </div>
+
+        <div id="rights">
+            <h2>10. Your Rights</h2>
+            <h3>UK/EU Users</h3>
+            <p>Under GDPR:</p>
+            <ul>
+                <li>Access your data</li>
+                <li>Request deletion</li>
+                <li>Correct inaccurate data</li>
+                <li>Restrict or object to processing</li>
+            </ul>
+            
+            <h3>U.S. Users</h3>
+            <p>Under CPRA and similar laws:</p>
+            <ul>
+                <li>Request access</li>
+                <li>Request deletion</li>
+                <li>Opt out of certain data uses</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div id="children">
+            <h2>11. Children’s Privacy</h2>
+            <p>We comply with COPPA.<br>Where applicable, parental consent is required for minors participating in research.</p>
+        </div>
+
+        <div id="health-data">
+            <h2>12. Health Data Handling</h2>
+            <p>Health-related data is treated as special category data under applicable laws.<br>We collect such data only with explicit consent and apply enhanced safeguards.</p>
+        </div>
+
+        <hr>
+
+        <div id="security">
+            <h2>13. Security Measures</h2>
+            <p>We implement administrative, technical, and organizational safeguards to protect your data.</p>
+        </div>
+
+        <hr>
+
+        <div id="ethics">
+            <h2>14. Research Ethics</h2>
+            <p>Focus Quota aligns with industry standards, including:</p>
+            <ul>
+                <li>ESOMAR</li>
+                <li>Insights Association</li>
+            </ul>
+        </div>
+
+        <div id="contact">
+            <h2>15. Data Protection Contact (DPO / Privacy Contact)</h2>
+            <p>For privacy-related requests, contact:<br><strong>Opinions@FocusQuota.com</strong></p>
+        </div>
+
+        <hr>
+
+        <div id="updates">
+            <h2>16. Updates to This Policy</h2>
+            <p>We may update this Privacy Policy periodically. Updates will be posted on this page.</p>
+        </div>
+
+        <div class="security-row">
+            <div class="security-grid">
+                <!-- HIPAA -->
+                <div class="security-item">
+                    <div class="security-icon">
+                        <img src="images/badge-hipaa-compliant.png" alt="HIPAA">
+                    </div>
+                    <div class="security-text">
+                        <div class="security-title">HIPAA</div>
+                        <div class="security-desc">Compliant</div>
+                    </div>
+                    <div class="security-check">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                </div>
+
+                <!-- GDPR -->
+                <div class="security-item">
+                    <div class="security-icon">
+                        <img src="images/badge-cdgr-ccpa.png" alt="GDPR">
+                    </div>
+                    <div class="security-text">
+                        <div class="security-title">GDPR & CCPA</div>
+                        <div class="security-desc">Ready</div>
+                    </div>
+                    <div class="security-check">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                </div>
+
+                <!-- SSL -->
+                <div class="security-item">
+                    <div class="security-icon">
+                        <img src="images/badge-ssl-secure.png" alt="SSL">
+                    </div>
+                    <div class="security-text">
+                        <div class="security-title">SSL Secure</div>
+                        <div class="security-desc">Encryption</div>
+                    </div>
+                    <div class="security-check">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <a href="/privacy">Privacy</a>
+            <a href="/terms">Terms</a>
+            <a href="/cookies">Cookies</a>
+            <a href="/disclaimer">Disclaimer</a>
+            <a href="/participant-agreement">Participant Agreement</a>
+        </div>
+    </div>
+
+    <div class="sticky-cta">Join & Get Paid for Studies → FocusQuota.com</div>
+
+</body>
+
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Quota | Disclaimer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --fq-navy: #060F25;
+            --fq-dark-navy: #020716;
+            --fq-cyan: #40D3EF;
+            --fq-gold: #F7BA20;
+            --fq-green: #378229;
+            --fq-text: #333;
+            --fq-bg: #F8F9FA;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--fq-text);
+            background: var(--fq-bg);
+            line-height: 1.7;
+            padding-bottom: 70px;
+        }
+
+        /* --- Header (Homepage Replica) --- */
+        .site-header {
+            background-color: var(--fq-navy);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Logo Styling */
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-fq-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 48px;
+            letter-spacing: -4px;
+            line-height: 1;
+        }
+
+        .logo-fq-circle .f-blue { color: #00AEEF; position: relative; z-index: 2; }
+        .logo-fq-circle .q-green { color: #8DC63F; margin-left: -5px; position: relative; z-index: 1; }
+
+        .logo-text-wrapper {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 15px;
+        }
+
+        .logo-main-text {
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            letter-spacing: 0.5px;
+            line-height: 1;
+            text-transform: uppercase;
+        }
+
+        .logo-main-text span { color: #8DC63F; }
+
+        .logo-sub-text {
+            color: #bbb;
+            font-size: 13px;
+            font-weight: 500;
+            margin-top: 5px;
+            letter-spacing: 0.2px;
+        }
+
+        /* Nav Links */
+        .main-nav {
+            display: flex;
+            gap: 85px;
+            transform: translateY(-5px);
+        }
+
+        .main-nav a {
+            color: white;
+            text-decoration: none;
+            font-family: var(--font-heading);
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+        }
+
+        .main-nav a:hover { color: var(--fq-cyan); }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .header-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: white;
+            font-size: 20px;
+            transform: translateY(-5px);
+        }
+
+        .header-chat, .header-user { cursor: pointer; position: relative; }
+        .chat-dot {
+            position: absolute;
+            top: -2px;
+            right: -4px;
+            width: 8px;
+            height: 8px;
+            background-color: var(--fq-gold);
+            border-radius: 50%;
+        }
+
+                /* Global Header Fixes */
+        .nav-toggle { display: none !important; }
+        .hamburger { display: none; }
+
+        /* Mobile Adjustments */
+        @media (max-width: 992px) {
+            .header-container { padding: 10px 15px; }
+            .logo-area { scale: 0.7; }
+            .main-nav { display: none; } /* Handle mobile dropdown logic separately if needed */
+            .hamburger { display: flex; }
+            .logo-text-wrapper { display: none; } /* Simplify on mobile header */
+        }
+
+        /* Content Styling */
+        .policy-container {
+            max-width: 900px;
+            margin: 60px auto;
+            background: white;
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--fq-navy);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--fq-navy);
+            margin: 45px 0 20px;
+            border-left: 5px solid var(--fq-navy);
+            padding-left: 20px;
+        }
+
+        p {
+            margin-bottom: 25px;
+            color: #555;
+            font-size: 17px;
+        }
+
+        .policy-container ul {
+            margin-bottom: 25px;
+            padding-left: 20px;
+        }
+
+        .policy-container li {
+            color: #555;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        
+        .policy-container h3 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--fq-navy);
+            margin: 30px 0 15px;
+        }
+
+        .policy-container hr {
+            border: 0;
+            border-top: 1px solid #E2E8F0;
+            margin: 40px 0;
+        }
+
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a { color: #000000; font-size: 14px; text-decoration: none; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--fq-navy); }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo-area">
+                <div class="logo-fq-circle">
+                    <span class="f-blue">F</span><span class="q-green">Q</span>
+                </div>
+                <div class="logo-text-wrapper">
+                    <div class="logo-main-text">FOCUS <span>QUOTA</span></div>
+                    <div class="logo-sub-text">Connecting the Nation to Research</div>
+                </div>
+            </a>
+            
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            
+            <nav class="main-nav">
+                                <a href="#">HOME</a>
+                <a href="#">SERVICES</a>
+                <a href="#">RESOURCES</a>
+                <a href="#">EARN</a>
+                <a href="#">CONTACT</a>
+            </nav>
+
+                         <div class="header-actions">
+                <div class="header-icons">
+                     <div class="header-chat">
+                         <i class="fa-regular fa-comment-dots"></i>
+                         <span class="chat-dot"></span>
+                     </div>
+                     <div class="header-user">
+                         <i class="fa-solid fa-user"></i>
+                     </div>
+                 </div>
+             </div>
+        </div>
+    </header>
+
+    <div class="policy-container">
+        <h1>Focus Quota | Disclaimer <span style="display: block; font-size: 22px; font-weight: 600; opacity: 0.7; margin-top: 10px;">Disclaimer</span></h1>
+        
+        
+        <p style="text-align: center; color: #666; font-size: 15px; margin-top: -10px; margin-bottom: 40px; font-weight: 500;">Effective Date: 4/30/2026</p>
+
+        <div id="general-info">
+            <h2>1. General Information</h2>
+            <p>The information provided on FocusQuota.com is for general informational and research participation purposes only.</p>
+        </div>
+
+        <hr>
+
+        <div id="no-advice">
+            <h2>2. No Professional Advice</h2>
+            <p>We do not provide legal, medical, or financial advice. Any information shared should not be relied upon as professional guidance.</p>
+        </div>
+
+        <div id="affiliate">
+            <h2>3. Affiliate Disclosure</h2>
+            <p>In accordance with FTC Endorsement Guidelines, Focus Quota may earn commissions from affiliate links.</p>
+            <p>This does not impact participant eligibility, study selection, or compensation.</p>
+        </div>
+
+        <hr>
+
+        <div id="research">
+            <h2>4. Research Participation</h2>
+            <ul>
+                <li>Participation in studies is voluntary</li>
+                <li>Qualification is not guaranteed</li>
+                <li>Incentives vary and are not guaranteed until completion</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div id="earnings">
+            <h2>5. Earnings Disclaimer</h2>
+            <p>We do not guarantee:</p>
+            <ul>
+                <li>Frequency of study invitations</li>
+                <li>Eligibility for studies</li>
+                <li>Specific earnings or income</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div id="links">
+            <h2>6. External Links</h2>
+            <p>We are not responsible for third-party websites, services, or content accessed through external links.</p>
+        </div>
+
+        <div id="liability">
+            <h2>7. Limitation of Liability</h2>
+            <p>Focus Quota is not liable for:</p>
+            <ul>
+                <li>Decisions made based on site content</li>
+                <li>Missed opportunities or study eligibility</li>
+                <li>Third-party actions</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div id="contact">
+            <h2>8. Contact</h2>
+            <p>For questions:<br><strong>Opinions@FocusQuota.com</strong></p>
+        </div>
+
+        <div class="footer-links">
+            <a href="/privacy">Privacy</a>
+            <a href="/terms">Terms</a>
+            <a href="/cookies">Cookies</a>
+            <a href="/disclaimer">Disclaimer</a>
+            <a href="/participant-agreement">Participant Agreement</a>
+        </div>
+    </div>
+
+</body>
+</html>
